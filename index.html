@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dil Se Maafi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(180deg, #0f2027, #203a43, #2c5364);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+        padding: 20px;
+    }
+
+    .card {
+        max-width: 750px;
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 20px;
+        padding: 30px;
+        box-shadow: 0 0 25px rgba(255, 255, 255, 0.1);
+        animation: fadeIn 2s ease;
+    }
+
+    h1 {
+        text-align: center;
+        font-weight: 500;
+        margin-bottom: 20px;
+        color: #ffd6e8;
+    }
+
+    p {
+        line-height: 1.8;
+        font-size: 16px;
+        white-space: pre-line;
+        animation: slideUp 2s ease;
+    }
+
+    .heart {
+        text-align: center;
+        font-size: 28px;
+        margin: 25px 0;
+        animation: pulse 1.5s infinite;
+    }
+
+    button {
+        display: block;
+        margin: 30px auto 0;
+        padding: 12px 30px;
+        border: none;
+        border-radius: 30px;
+        background: #ff5c8a;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        box-shadow: 0 0 15px rgba(255, 92, 138, 0.6);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    button:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 25px rgba(255, 92, 138, 0.9);
+    }
+
+    .hidden-message {
+        display: none;
+        margin-top: 20px;
+        text-align: center;
+        color: #ffeef4;
+        font-size: 17px;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+        from { transform: translateY(20px); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+        100% { transform: scale(1); }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Dil Se Maafi 💔</h1>
+
+    <p>
+I am so so so so so so so so so so so so so so sooooooooooo sorrrrrryyyyyyyyyyyyyy 
+sach mein dil say bht ziyada sorry hun mujhyee aesy nhi karna chahiye thaa kay 
+mein tumhaye yeh bolti kay tum ja saktyyy han mujhye pata hai tum apni marzi karni ho 
+tou kar sakty ho bus meri baat ka matlab yehi tha kay agar tum sirf meri waja say baat 
+nhi karty or tumahye bat karna pasand hai tou tum kar sakty ho baatt meri taraf say ijazat hai mein yeh nhi keh rhi thi kay chalay jao ya something 
+i hope tum understand karo gay i swear mein sach mein bht react kar deti jab kay wo baat bht neutral thii 
+i amm reallllllllyyyyyyyyyy sorrryyyyy mujhye pata hai meri jaan mujhye maaf kar dy gyii 
+or han additionally yeh kay mujhye tunhaye bata kar janaaa chhaiye tha namaz parhny kay liye 
+but mujhy nhi pata tha kay tum wapis ao gy ya nhi  touuu is liye nhi bataya pata hota tou bata kar jati kay namaz parh kar aiiiiii 
+i am realllyyy sorry sach mein i promise ayanda nhi karun gyi mujhye pata hai tum meri baat par yakeen karo gy or mujhye maaaf kar kay meri mazrat qabool karo gayyy hainaa 
+tunhaye pata hai na mujhye samjh nhi ataa tou tum meri khotahi ko maaf kar dooo pleaseee 🥹🥹🥹🥹🥹🥹🥹🥹🥹 
+or han tum mery liye bht important hun or tumhari narazgi mujh say bardasht nhi hoti haiii 
+or yeh tumahye pata hai or mujhye umeed hai kay tum nhi chaho gay kay mein sad raho ya pareshan raho tou is 
+luye ap meri sorry ko qabool kar lein pleaseee 🙏🙏🥺🥺🥺🥺🥺
+    </p>
+
+    <div class="heart">🥹💗🥹</div>
+
+    <button onclick="showMessage()">Maaf Kar Do Please</button>
+
+    <div class="hidden-message" id="forgiveText">
+        Tumhari muskurahat meri duniya theek kar deti hai 🌙  
+        Please meri maafi qabool kar lo 🤍
+    </div>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("forgiveText").style.display = "block";
+}
+</script>
+
+</body>
+</html>
